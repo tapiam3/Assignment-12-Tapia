@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Space+Grotesk:wght@300..700&display=swap');
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Space Grotesk', sans-serif;
+        background-color: #E2E6E5;
+        color: #252623;
+        padding: 24px;
+        transition: background-color 0.3s, color 0.3s;
+    }
+
+    header {
+        background-color: #FFFFFF;
+        padding: 0px;
+        margin-bottom: 20px;
+        position: relative;
+        transition: background-color 0.3s;
+    }
+
+    h1 {
+        font-family: 'Manrope', sans-serif;
+        font-size: 48pt;
+        font-weight: 800;
+        text-align: center;
+        margin: 0;
+        color: #252623;
+        transition: color 0.3s;
+    }
+
+    #textbox {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        background: #FFFFFF;
+        transition: background-color 0.3s;
+    }
+
+    figure {
+        width: 200px;
+        margin: 24px;
+    }
+
+    figure img {
+        width: 200px;
+        height: 280px;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.5s;
+    }
+
+    figure img:hover {
+        transform: scale(1.03);
+    }
+
+    figcaption {
+        font-family: 'Lexend', sans-serif;
+        font-size: 12pt;
+        font-weight: 400;
+        margin-top: 12px;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+    /* Dark Mode Button */
+    #darkMode {
+        position: absolute;
+        right: 20px;
+        top: 20px;
+        padding: 10px 16px;
+        border: none;
+        border-radius: 20px;
+        background-color: #252623;
+        color: white;
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 11pt;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    #darkMode:hover {
+        background-color: #555;
+    }
+
+    /* Dark Mode Colors */
+    body.dark-mode {
+        background-color: #252623;
+        color: #E2E6E5;
+    }
+
+    body.dark-mode header,
+    body.dark-mode #textbox {
+        background-color: #383A36;
+    }
+
+    body.dark-mode h1 {
+        color: #E2E6E5;
+    }
+
+    body.dark-mode #darkMode {
+        background-color: #E2E6E5;
+        color: #252623;
+    }
+
+</style>
+</head>
+
+<body>
+    <header>
+        <h1>Portfolio</h1>
+        <button id="darkMode">Dark Mode</button>
+    </header>
+<div id="textbox">
+        <figure>
+            <a href="images/menudesign_tapia.jpg">
+                <img src="images/menudesign_tapia.jpg"
+                     alt="Menu design for a Southwestern cafe concept">
+            </a>
+            <figcaption>Menu design for a Southwestern cafe concept</figcaption>
+        </figure>
+        <figure>
+            <a href="images/infographic_tapia.jpg">
+                <img src="images/infographic_tapia.jpg"
+                     alt="Infographic on the benefits of public transit">
+            </a>
+            <figcaption>Infographic on the benefits of public transit</figcaption>
+        </figure>
+
+        <figure>
+            <a href="images/restless_tapia.jpg">
+                <img src="images/restless_tapia.jpg"
+                 alt="Restless" Oil on Canvas, 2026>
+		    </a>
+			<figcaption>"Restless" Oil on Canvas, 2026</figcaption>
+        </figure>
+    </div>
+    <script>
+        const darkModeButton = document.getElementById("darkMode");
+        darkModeButton.addEventListener("click", function() {
+            document.body.classList.toggle("dark-mode");
+            if (document.body.classList.contains("dark-mode")) {
+                darkModeButton.textContent = "Light Mode";
+            } else {
+                darkModeButton.textContent = "Dark Mode";
+            }
+        });
+    </script>
+
+</body>
+</html>
